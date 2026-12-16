@@ -21,4 +21,6 @@ RTL design and layered OOP verification environment for a 7-bit addressed I2C Ma
 2\. Add `tb/testbench.sv` under \*\*Simulation Sources (`sim\_1`)\*\* (`tb\_i2c\_top` as Simulation Top).
 
 3\. Click \*\*Run Behavioral Simulation\*\* and press \*\*F3 (Run All)\*\* to execute all 30 randomized write, read, and invalid-address NACK transactions.
+<img width="2788" height="792" alt="image" src="https://github.com/user-attachments/assets/1e82dbc1-73a8-464e-9ed0-4cd4b3a8d152" />
+<img width="636" height="758" alt="Screenshot 2026-12-14 183407" src="https://github.com/user-attachments/assets/5da48d38-743f-4e41-8b6c-3f5589403e2b" />
 
