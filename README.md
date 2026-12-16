@@ -23,4 +23,5 @@ RTL design and layered OOP verification environment for a 7-bit addressed I2C Ma
 3\. Click \*\*Run Behavioral Simulation\*\* and press \*\*F3 (Run All)\*\* to execute all 30 randomized write, read, and invalid-address NACK transactions.
 <img width="2788" height="792" alt="image" src="https://github.com/user-attachments/assets/1e82dbc1-73a8-464e-9ed0-4cd4b3a8d152" />
 <img width="636" height="758" alt="Screenshot 2026-12-14 183407" src="https://github.com/user-attachments/assets/5da48d38-743f-4e41-8b6c-3f5589403e2b" />
+<img width="486" height="532" alt="Screenshot 2026-12-14 184113" src="https://github.com/user-attachments/assets/2c8d01f3-99e5-48b9-bc27-3d4e0018ae44" />
 
